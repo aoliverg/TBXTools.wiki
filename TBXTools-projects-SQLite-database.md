@@ -1,6 +1,13 @@
-## TBXTools projects SQLite database
+TBXTools projects are stored as SQLite database. If we run the following code a sqlite database (project.sqlite) will be created.
 
-TBXTools projects are stored as SQLite database. If we run the above program a sqlite database (project.sqlite) will be created. As TBXTool projects are sqlite3 databases we can use sqlite3 to open them and inspect its content:
+`from TBXTools import *`
+
+`extractor=TBXTools()`
+
+`extractor.create_project("project.sqlite","eng",overwrite=True)`
+
+
+As TBXTool projects are sqlite3 databases we can use sqlite3 to open them and inspect its content:
 
 `sqlite3 project.sqlite`
 
